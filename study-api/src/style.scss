@@ -1,0 +1,22 @@
+
+.loading{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(225, 204, 204, 0.212);
+    color: white;
+    font-size: 50px;
+    text-shadow: 0 0 3px rgb(31, 170, 226);
+    backdrop-filter: blur(4px);
+}
+img{
+    max-width: 70vw;
+    max-height: 90vh;
+    margin-top: 15px;
+    border-radius: 10px;
+}
